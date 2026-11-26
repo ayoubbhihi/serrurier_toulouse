@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -159,95 +159,31 @@
 
                 </div>
 
-                <!-- Right: Form -->
+                <!-- Right: Phone only (form removed: spam) -->
                 <div class="card bg-base-100 border shadow-lg">
-                    <div class="card-body">
+                    <div class="card-body space-y-4">
 
                         <h2 class="text-xl font-semibold mb-2">
-                            Demande de contact
+                            Comment se passe votre appel
                         </h2>
 
-                        <p class="text-sm text-gray-600 mb-6">
-                            Laissez-nous votre message, nous vous rappelons rapidement.
+                        <p class="text-sm text-gray-600">
+                            <strong>1.</strong> Vous expliquez votre problème : porte claquée, clé perdue, serrure bloquée ou à remplacer.
+                        </p>
+                        <p class="text-sm text-gray-600">
+                            <strong>2.</strong> Diagnostic par téléphone et devis annoncé avant tout déplacement.
+                        </p>
+                        <p class="text-sm text-gray-600">
+                            <strong>3.</strong> Vous validez, le serrurier se déplace à Toulouse ou dans les alentours.
                         </p>
 
-                        <form id="contact-form" class="space-y-4">
+                        <a href="tel:0601680781" class="btn bg-primary text-white w-full">
+                            Appeler le 06 01 68 07 81
+                        </a>
 
-                            <div class="form-control">
-                                <label class="label">
-                                    <span class="label-text">Nom</span>
-                                </label>
-                                <input type="text" name="nom" placeholder="Votre nom" class="input input-bordered"
-                                    required>
-                            </div>
-
-                            <div class="form-control">
-                                <label class="label">
-                                    <span class="label-text">Téléphone</span>
-                                </label>
-                                <input type="tel" name="telephone" placeholder="06 12 34 56 78"
-                                    class="input input-bordered" pattern="^0[1-9][0-9]{8}$" minlength="10"
-                                    maxlength="10" required>
-
-                            </div>
-
-                            <div class="form-control">
-                                <label class="label">
-                                    <span class="label-text">Message</span>
-                                </label>
-                                <textarea name="message" class="textarea textarea-bordered h-32"
-                                    placeholder="Décrivez votre problème de serrurerie…" required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn bg-primary text-white w-full">
-                                Envoyer la demande
-                            </button>
-
-                            <p class="text-xs text-gray-500 text-center">
-                                Aucun engagement • Devis annoncé avant intervention
-                            </p>
-
-                        </form>
-
-                        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
-                        <script>
-                            (function () {
-                                emailjs.init("2EZXFKqwhcyiHgjet"); // ✅ PUBLIC KEY
-                            })();
-
-                            const form = document.getElementById("contact-form");
-
-                            form.addEventListener("submit", function (e) {
-                                e.preventDefault();
-
-                                const btn = form.querySelector("button");
-                                btn.disabled = true;
-                                btn.textContent = "Envoi en cours…";
-
-                                emailjs.sendForm(
-                                    "service_k687rqq",                 // ✅ SERVICE ID (OK)
-                                    "template_d7vaafs",      // ❗ REMPLACE par TON Template ID EXACT
-                                    form
-                                ).then(
-                                    function () {
-                                        btn.textContent = "Message envoyé ✓";
-                                        form.reset();
-
-                                        setTimeout(() => {
-                                            btn.textContent = "Envoyer la demande";
-                                            btn.disabled = false;
-                                        }, 3000);
-                                    },
-                                    function (error) {
-                                        console.error("EmailJS error:", error);
-                                        btn.textContent = "Erreur, réessayer";
-                                        btn.disabled = false;
-                                    }
-                                );
-                            });
-                        </script>
-
+                        <p class="text-xs text-gray-500 text-center">
+                            Aucun engagement • Devis annoncé avant intervention
+                        </p>
 
                     </div>
                 </div>
