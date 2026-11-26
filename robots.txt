@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://serrurier-urgence-toulouse.fr/sitemap.xml
+Sitemap: https://serruriertoulousegaronne.fr/sitemap.xml
